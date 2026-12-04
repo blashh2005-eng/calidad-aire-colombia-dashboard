@@ -1,8 +1,8 @@
 # Calidad del aire en Colombia: partículas finas (PM2.5), 2011-2025
 
-[![Abrir en Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](URL_DEL_DASHBOARD)
+[![Abrir en Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://calidad-aire-colombia-pm25-unad-lolaya.streamlit.app)
 
-**Dashboard publicado:** URL_DEL_DASHBOARD
+**Dashboard publicado:** https://calidad-aire-colombia-pm25-unad-lolaya.streamlit.app
 
 ## Descripción del proyecto
 
